@@ -18,7 +18,11 @@
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
   body {
-    background: var(--bg);
+    background:
+      radial-gradient(1200px 620px at 50% -10%, rgba(184, 168, 143, 0.13), transparent 60%),
+      radial-gradient(900px 700px at 108% 108%, rgba(184, 168, 143, 0.08), transparent 55%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+      var(--bg);
     color: var(--ink);
     font-family: "Avenir Next", "Segoe UI", Helvetica, Arial, sans-serif;
     line-height: 1.6;
